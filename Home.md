@@ -56,3 +56,53 @@ listas ordenadas são criadas escrevendo um numero, seguido de uma ponto final e
    4. DMD
 3. Licenciaturas
    1. LESTI
+
+
+## Realce
+
+- **palavras a negrito** - rodear o texto que quero com dois **
+-  *italico* - rodear o texto com um *
+- ~~rasurado~~  -  rodear com dois ~~
+- ``i m monoespaço`` - rodear o texto com dois ``
+
+## Links
+
+Para criar links utiliza-se parentesis retos e parentesis curvos
+
+- [texto](link)
+- [Universidade do Algarve](https://ualg.pt)
+
+Links de referencia
+
+- [Google home][Google]
+- [Github][1]
+- [Markdown Guide]
+
+
+[Google]: https://google.com
+[1]: https://github.com
+[Markdown Guide]: https://www.markdownguide.org
+
+
+## Imagens
+
+Imagens são como links, só com um ponto de exclamação no inicio
+
+![icon markdown](https://seekicon.com/free-icon-download/markdown_4.png)
+
+texto depois da imagem
+
+<hr>
+
+## Codigo
+
+Posso escrever codigo que vai aparecer na mesma linha usando `print("ola")` como é este caso
+
+blocos de código
+
+```python
+n = input("Qual o numero" )
+y = 2*n
+print(y)
+```
+
