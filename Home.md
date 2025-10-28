@@ -28,3 +28,31 @@ aparecer
 toda
 numa
 linha
+
+## Listas
+
+listas podem ser ordenadas ou não ordenadas
+
+### Listas não ordenadas
+
+listas não ordenadas podem ser criadas utilizando o -, + ou *
+
+- pequeno almoço
+  - galão
+    - café
+    - leite
+- almoço
+- jantar
+
+### Listas Ordenadas
+
+listas ordenadas são criadas escrevendo um numero, seguido de uma ponto final e um espaço
+
+1. primeiro item
+2. CTeSP
+   1. STI
+   2. CC
+   3. TI
+   4. DMD
+3. Licenciaturas
+   1. LESTI
