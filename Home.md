@@ -84,6 +84,10 @@ Links de referencia
 [Markdown Guide]: https://www.markdownguide.org
 
 
+[Voltar ao inicio](#wiki-do-projeto-1)
+
+[Link para outra pagina](sintaxe-extendida)
+
 ## Imagens
 
 Imagens são como links, só com um ponto de exclamação no inicio
@@ -106,3 +110,11 @@ y = 2*n
 print(y)
 ```
 
+---
+
+## Citações
+
+> To or not to be?
+>
+> That is the question!
+> > subcitação
